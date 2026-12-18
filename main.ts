@@ -3,8 +3,10 @@
 // (1-160 characters) and the pairwise judge read it.
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// Tightened from the first draft: "Day 7" carries the week of neglect in
+// five characters, so the payout punchline lands in one breath.
 const complaint =
-  "It's been a week without water, and I've stopped wilting for attention and started wilting for the life insurance payout.";
+  "Day 7 without water: I'm no longer wilting for attention, I'm wilting for the life insurance payout.";
 
 // Normalize to exactly one line with a single trailing newline so the
 // gate's character count is deterministic on every run.
